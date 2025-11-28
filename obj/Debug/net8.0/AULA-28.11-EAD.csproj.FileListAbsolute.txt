@@ -1,0 +1,14 @@
+C:\Users\486114624\Documents\AULA-28.11-EAD\bin\Debug\net8.0\AULA-28.11-EAD.exe
+C:\Users\486114624\Documents\AULA-28.11-EAD\bin\Debug\net8.0\AULA-28.11-EAD.deps.json
+C:\Users\486114624\Documents\AULA-28.11-EAD\bin\Debug\net8.0\AULA-28.11-EAD.runtimeconfig.json
+C:\Users\486114624\Documents\AULA-28.11-EAD\bin\Debug\net8.0\AULA-28.11-EAD.dll
+C:\Users\486114624\Documents\AULA-28.11-EAD\bin\Debug\net8.0\AULA-28.11-EAD.pdb
+C:\Users\486114624\Documents\AULA-28.11-EAD\obj\Debug\net8.0\AULA-28.11-EAD.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\486114624\Documents\AULA-28.11-EAD\obj\Debug\net8.0\AULA-28.11-EAD.AssemblyInfoInputs.cache
+C:\Users\486114624\Documents\AULA-28.11-EAD\obj\Debug\net8.0\AULA-28.11-EAD.AssemblyInfo.cs
+C:\Users\486114624\Documents\AULA-28.11-EAD\obj\Debug\net8.0\AULA-28.11-EAD.csproj.CoreCompileInputs.cache
+C:\Users\486114624\Documents\AULA-28.11-EAD\obj\Debug\net8.0\AULA-28.11-EAD.dll
+C:\Users\486114624\Documents\AULA-28.11-EAD\obj\Debug\net8.0\refint\AULA-28.11-EAD.dll
+C:\Users\486114624\Documents\AULA-28.11-EAD\obj\Debug\net8.0\AULA-28.11-EAD.pdb
+C:\Users\486114624\Documents\AULA-28.11-EAD\obj\Debug\net8.0\AULA-28.11-EAD.genruntimeconfig.cache
+C:\Users\486114624\Documents\AULA-28.11-EAD\obj\Debug\net8.0\ref\AULA-28.11-EAD.dll
